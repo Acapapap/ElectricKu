@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F7FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Page Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="About ElectricKu"
+            android:textColor="#123B70"
+            android:textSize="26sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Learn more about this application and its developer."
+            android:textColor="#718096"
+            android:textSize="14sp"/>
+
+        <!-- Student Information Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/bg_card"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <ImageView
+                android:id="@+id/imgStudent"
+                android:layout_width="110dp"
+                android:layout_height="110dp"
+                android:src="@drawable/studentphoto"
+                android:scaleType="centerCrop"
+                android:background="@drawable/bg_icon"
+                android:contentDescription="Student photograph"/>
+
+            <TextView
+                android:id="@+id/tvStudentName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="center"
+                android:text="AMIRUL ASHRAF BIN ZULKARNAIN"
+                android:textColor="#123B70"
+                android:textSize="19sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tvStudentID"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:text="Student ID: 2024208566"
+                android:textColor="#718096"
+                android:textSize="14sp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:text="ICT602 - Mobile Technology"
+                android:textColor="#718096"
+                android:textSize="14sp"/>
+
+        </LinearLayout>
+
+        <!-- Application Information -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="About the Application"
+                android:textColor="#123B70"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="ElectricKu is a mobile application designed to estimate monthly electricity bills based on electricity consumption and rebate percentage. It calculates electricity charges using the block tariff method and stores billing records in a local SQLite database."
+                android:textColor="#52677E"
+                android:textSize="14sp"
+                android:lineSpacingExtra="5dp"/>
+
+        </LinearLayout>
+
+        <!-- Usage Instructions -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="How to Use ElectricKu"
+                android:textColor="#123B70"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="1. Open the Calculator page.\n\n2. Select the billing month from the dropdown list.\n\n3. Enter your electricity consumption in kWh (1–1000).\n\n4. Adjust the rebate slider between 0% and 5%.\n\n5. Press Calculate Bill to estimate your electricity charges.\n\n6. Review the total charges and final cost after rebate.\n\n7. Press Save Bill to store your calculation in the local database.\n\n8. Open Bill History to view previously saved bills.\n\n9. Select a bill to view its details, update its information or delete it."
+                android:textColor="#52677E"
+                android:textSize="14sp"
+                android:lineSpacingExtra="5dp"/>
+
+        </LinearLayout>
+
+        <!-- GitHub Information -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Application Website"
+                android:textColor="#123B70"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tvGithub"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Visit ElectricKu on GitHub"
+                android:textColor="#1769AA"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:clickable="true"
+                android:focusable="true"/>
+
+        </LinearLayout>
+
+        <!-- Copyright -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:text="© 2026 ElectricKu. All Rights Reserved."
+            android:textColor="#94A3B8"
+            android:textSize="12sp"/>
+
+        <Button
+            android:id="@+id/btnAboutBack"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Back to Calculator"
+            android:textAllCaps="false"
+            android:backgroundTint="#1769AA"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+</ScrollView>
