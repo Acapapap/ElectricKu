@@ -176,14 +176,5 @@
             android:textColor="#94A3B8"
             android:textSize="12sp"/>
 
-        <Button
-            android:id="@+id/btnAboutBack"
-            android:layout_width="match_parent"
-            android:layout_height="52dp"
-            android:text="Back to Calculator"
-            android:textAllCaps="false"
-            android:backgroundTint="#1769AA"
-            android:textColor="#FFFFFF"/>
-
     </LinearLayout>
 </ScrollView>
